@@ -1,872 +1,149 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zekarias Tilahun Kefato | Senior AI Scientist</title>
-    <meta name="description" content="Senior AI Scientist at AstraZeneca specializing in Graph Neural Networks, LLMs, and Machine Learning.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .serif { font-family: 'Playfair Display', serif; }
-        .gradient-text {
-            background: linear-gradient(135deg, #1e293b 0%, #3b82f6 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        
-        @keyframes float {
-            0%, 100% { transform: translateY(0px) rotate(0deg); }
-            50% { transform: translateY(-15px) rotate(1deg); }
-        }
-        
-        @keyframes pulse-node {
-            0%, 100% { transform: scale(1); opacity: 0.9; }
-            50% { transform: scale(1.2); opacity: 1; }
-        }
-        
-        .float-animation { animation: float 6s ease-in-out infinite; }
-        .animate-pulse-slow { animation: pulse-node 3s ease-in-out infinite; }
-        
-        .skill-tag {
-            transition: all 0.3s ease;
-        }
-        .skill-tag:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
-        }
-        
-        html { scroll-behavior: smooth; }
-        
-        .avatar-ring {
-            position: relative;
-        }
-        .avatar-ring::before {
-            content: '';
-            position: absolute;
-            inset: -4px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #f97316);
-            z-index: -1;
-            animation: spin 8s linear infinite;
-        }
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-        
-        /* Graph interaction styles */
-        #graph-container {
-            cursor: pointer;
-            transition: transform 0.3s ease;
-            user-select: none;
-            -webkit-tap-highlight-color: transparent;
-        }
-        #graph-container:hover {
-            transform: scale(1.02);
-        }
-        #graph-container:active {
-            transform: scale(0.98);
-        }
-        
-        .shockwave {
-            animation: shockwave-expand 0.8s ease-out forwards;
-            opacity: 0;
-        }
-        
-        @keyframes shockwave-expand {
-            0% {
-                r: 0;
-                opacity: 0.8;
-                stroke-width: 5;
-            }
-            100% {
-                r: 200;
-                opacity: 0;
-                stroke-width: 0;
-            }
-        }
-        
-        .node-burst {
-            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-        }
-        
-        .community-rotate {
-            transform-origin: 250px 250px;
-            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zekarias Tilahun Kefato | Senior AI Scientist at AstraZeneca</title>
+  <meta name="description" content="Zekarias Tilahun Kefato, Senior AI Scientist at AstraZeneca, works on graph machine learning, predictive modelling and agentic AI for early-stage drug discovery.">
+  <meta name="author" content="Zekarias Tilahun Kefato">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://zekarias-tilahun.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Zekarias Tilahun Kefato | Senior AI Scientist">
+  <meta property="og:description" content="I develop predictive models and AI agents for early-stage drug discovery. Explore my applied research in graph machine learning and agentic AI.">
+  <meta property="og:url" content="https://zekarias-tilahun.github.io/">
+  <meta property="og:image" content="https://zekarias-tilahun.github.io/resources/images/zack.jpg">
+  <meta property="og:image:alt" content="Portrait of Zekarias Tilahun Kefato">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://zekarias-tilahun.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Zekarias Tilahun Kefato",
+      "alternateName": "Zekarias T. Kefato",
+      "jobTitle": "Senior AI Scientist",
+      "worksFor": {"@type": "Organization", "name": "AstraZeneca"},
+      "image": "https://zekarias-tilahun.github.io/resources/images/zack.jpg",
+      "sameAs": ["https://github.com/zekarias-tilahun"],
+      "knowsAbout": ["Graph machine learning", "Graph neural networks", "Graph representation learning", "Self-supervised graph learning", "Context-aware graph representation learning", "Knowledge graph embedding", "Predictive modelling", "AI agents", "Agentic AI", "MLOps", "Drug discovery"]
+    }
+  }
+  </script>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="#top" aria-label="ZTK home"><span aria-hidden="true">&gt;_</span> ZTK</a>
+      <nav aria-label="Main">
+        <button type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+        <div id="navigation">
+          <a href="#research">Applied Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200 transition-all duration-300" id="navbar">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold text-slate-900 tracking-tight">ZTK</a>
-            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
-                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
-                <a href="#research" class="hover:text-blue-600 transition-colors">Research</a>
-                <a href="#activities" class="hover:text-blue-600 transition-colors">Activities</a>
-                <a href="#skills" class="hover:text-blue-600 transition-colors">Skills</a>
-                <a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a>
-            </div>
-            <button id="mobile-menu-btn" class="md:hidden text-slate-600 p-2">
-                <i data-lucide="menu" class="w-6 h-6"></i>
-            </button>
+  <main id="main" class="wrap">
+    <div class="intro" id="about">
+      <div class="identity">
+        <p class="command" aria-hidden="true"><span>$</span> whoami</p>
+        <h1>Zekarias Tilahun Kefato</h1>
+        <p class="role">Senior AI Scientist <span>at</span> AstraZeneca</p>
+      </div>
+      <div class="portrait">
+        <img src="/resources/images/zack.jpg" width="485" height="514" alt="Zekarias Tilahun Kefato" fetchpriority="high">
+      </div>
+      <div class="bio">
+        <p>My research focuses on graph machine learning and predictive modelling for early-stage drug discovery. Since 2022, I’ve worked at AstraZeneca in Cambridge, UK, building on my postdoctoral research at KTH Royal Institute of Technology.</p>
+        <p>I develop and apply predictive models in the early stages of drug discovery. For example, I use graph machine learning to analyse biological knowledge graphs and identify genes that could be drug targets for a given disease.</p>
+        <p>I also build AI agents and design agentic workflows to help scientists carry out and automate tasks in early-stage drug discovery.</p>
+        <div class="actions">
+          <a class="download" href="/assets/cv/CV.pdf" download="CV.pdf">
+            <span aria-hidden="true">↓</span> Download CV
+          </a>
+          <a href="https://github.com/zekarias-tilahun">GitHub</a>
+          <a href="https://www.linkedin.com/in/zekarias-tilahun-kefato/">LinkedIn</a>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 absolute w-full shadow-lg">
-            <div class="px-6 py-4 space-y-3">
-                <a href="#about" class="block text-slate-600 hover:text-blue-600 py-2">About</a>
-                <a href="#research" class="block text-slate-600 hover:text-blue-600 py-2">Research</a>
-                <a href="#activities" class="block text-slate-600 hover:text-blue-600 py-2">Activities</a>
-                <a href="#skills" class="block text-slate-600 hover:text-blue-600 py-2">Skills</a>
-                <a href="#contact" class="block text-slate-600 hover:text-blue-600 py-2">Contact</a>
-            </div>
-        </div>
-    </nav>
+      </div>
+    </div>
 
-    <!-- Hero Section -->
-    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-slate-100 -z-10"></div>
-        <div class="absolute top-20 right-0 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
-        <div class="absolute bottom-0 left-0 w-96 h-96 bg-slate-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse" style="animation-delay: 2s"></div>
-        
-        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center w-full">
-            <!-- Left Column: Avatar + Info -->
-            <div class="flex flex-col items-center text-center space-y-6 order-1">
-                <!-- Avatar Photo -->
-                <div class="relative">
-                    <div class="w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-white shadow-2xl avatar-ring">
-                        <img src="https://zekarias-tilahun.github.io/resources/images/zack.jpg" 
-                             alt="Zekarias Tilahun" 
-                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="absolute bottom-4 right-4 w-6 h-6 bg-green-500 border-4 border-white rounded-full" title="Available for collaboration"></div>
-                </div>
-                
-                <div class="space-y-2">
-                    <h1 class="text-3xl md:text-4xl font-bold text-slate-900">
-                        Zekarias Tilahun Kefato
-                    </h1>
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
-                        <span class="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></span>
-                        Senior AI Scientist @ AstraZeneca
-                    </div>
-                </div>
-                
-                <p class="text-lg md:text-xl text-slate-600 leading-relaxed max-w-md">
-                    Specializing in Graph Neural Networks, Predictive Modeling, MLOps, Applied Large Language Models. Bridging cutting-edge ML research with real-world applications.
-                </p>
-                
-                <div class="flex flex-wrap gap-3 justify-center pt-2">
-                    <a href="#contact" class="px-6 py-3 bg-slate-900 text-white rounded-full font-medium hover:bg-slate-800 transition-all hover:scale-105 shadow-lg text-sm">
-                        Get in Touch
-                    </a>
-                    <a href="https://zekarias-tilahun.github.io/resources/docs/cv.pdf" class="px-6 py-3 border-2 border-slate-300 text-slate-700 rounded-full font-medium hover:border-slate-900 hover:text-slate-900 transition-all text-sm">
-                        Download CV
-                    </a>
-                </div>
-                
-                <div class="flex gap-4 pt-4">
-                    <a href="https://github.com/zekarias-tilahun" target="_blank" rel="noopener" class="w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-slate-600 hover:text-blue-600 hover:scale-110 transition-all">
-                        <i data-lucide="github" class="w-5 h-5"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/zekarias-tilahun-kefato/" target="_blank" rel="noopener" class="w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-slate-600 hover:text-blue-600 hover:scale-110 transition-all">
-                        <i data-lucide="linkedin" class="w-5 h-5"></i>
-                    </a>
-                    <a href="https://scholar.google.com/citations?user=1A6eikYAAAAJ" target="_blank" rel="noopener" class="w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-slate-600 hover:text-blue-600 hover:scale-110 transition-all">
-                        <i data-lucide="graduation-cap" class="w-5 h-5"></i>
-                    </a>
-                    <a href="mailto:zekariastilahun.kefato@astrazeneca.com" class="w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-slate-600 hover:text-blue-600 hover:scale-110 transition-all">
-                        <i data-lucide="mail" class="w-5 h-5"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <!-- Right Column: Interactive Community Graph Visualization -->
-            <div class="relative flex justify-center items-center order-2">
-                <div id="graph-container" class="relative w-80 h-80 md:w-[450px] md:h-[450px] float-animation" title="Click to interact with the graph">
-                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-indigo-600/10 rounded-full blur-3xl"></div>
-                    
-                    <svg id="community-graph" viewBox="0 0 500 500" class="w-full h-full drop-shadow-2xl overflow-visible">
-                        <defs>
-                            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"/>
-                                    <feMergeNode in="SourceGraphic"/>
-                                </feMerge>
-                            </filter>
-                            <radialGradient id="shockwaveGradient">
-                                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.8"/>
-                                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
-                            </radialGradient>
-                        </defs>
-                        
-                        <!-- Shockwave ripple (hidden by default) -->
-                        <circle id="shockwave" cx="250" cy="250" r="0" fill="none" stroke="url(#shockwaveGradient)" stroke-width="4" opacity="0" />
-                        
-                        <!-- Edges between communities -->
-                        <g id="inter-edges" stroke="#cbd5e1" stroke-width="1.5" opacity="0.4">
-                            <line x1="150" y1="120" x2="280" y2="150" />
-                            <line x1="130" y1="180" x2="260" y2="200" />
-                            <line x1="320" y1="280" x2="360" y2="220" />
-                            <line x1="300" y1="330" x2="340" y2="280" />
-                            <line x1="380" y1="320" x2="320" y2="380" />
-                            <line x1="400" y1="360" x2="350" y2="400" />
-                            <line x1="180" y1="350" x2="120" y2="320" />
-                            <line x1="220" y1="380" x2="160" y2="360" />
-                            <line x1="250" y1="250" x2="320" y2="220" />
-                        </g>
-                        
-                        <!-- Blue Community Edges -->
-                        <g id="blue-edges" class="community-edges" stroke="#3b82f6" stroke-width="2" opacity="0.6">
-                            <line data-node1="120,100" data-node2="150,120" />
-                            <line data-node1="150,120" data-node2="130,180" />
-                            <line data-node1="130,180" data-node2="100,150" />
-                            <line data-node1="100,150" data-node2="120,100" />
-                            <line data-node1="120,100" data-node2="130,180" />
-                            <line data-node1="80,200" data-node2="130,180" />
-                            <line data-node1="80,200" data-node2="100,150" />
-                            <line data-node1="150,220" data-node2="130,180" />
-                        </g>
-                        
-                        <!-- Purple Community Edges -->
-                        <g id="purple-edges" class="community-edges" stroke="#8b5cf6" stroke-width="2" opacity="0.6">
-                            <line data-node1="280,150" data-node2="320,120" />
-                            <line data-node1="320,120" data-node2="350,150" />
-                            <line data-node1="350,150" data-node2="320,180" />
-                            <line data-node1="320,180" data-node2="280,150" />
-                            <line data-node1="280,150" data-node2="350,150" />
-                            <line data-node1="320,120" data-node2="320,180" />
-                            <line data-node1="260,200" data-node2="320,180" />
-                            <line data-node1="300,100" data-node2="320,120" />
-                        </g>
-                        
-                        <!-- Orange Community Edges -->
-                        <g id="orange-edges" class="community-edges" stroke="#f97316" stroke-width="2" opacity="0.6">
-                            <line data-node1="360,220" data-node2="400,250" />
-                            <line data-node1="400,250" data-node2="420,300" />
-                            <line data-node1="420,300" data-node2="380,320" />
-                            <line data-node1="380,320" data-node2="360,220" />
-                            <line data-node1="360,220" data-node2="420,300" />
-                            <line data-node1="400,250" data-node2="380,320" />
-                            <line data-node1="440,280" data-node2="420,300" />
-                            <line data-node1="340,280" data-node2="380,320" />
-                        </g>
-                        
-                        <!-- Teal Community Edges -->
-                        <g id="teal-edges" class="community-edges" stroke="#14b8a6" stroke-width="2" opacity="0.6">
-                            <line data-node1="250,350" data-node2="320,380" />
-                            <line data-node1="320,380" data-node2="350,400" />
-                            <line data-node1="350,400" data-node2="320,420" />
-                            <line data-node1="320,420" data-node2="250,350" />
-                            <line data-node1="250,350" data-node2="350,400" />
-                            <line data-node1="320,380" data-node2="320,420" />
-                            <line data-node1="380,360" data-node2="350,400" />
-                            <line data-node1="280,400" data-node2="320,420" />
-                            <line data-node1="220,380" data-node2="250,350" />
-                        </g>
-                        
-                        <!-- Central Hub connections -->
-                        <g id="center-edges" stroke="#64748b" stroke-width="2" opacity="0.5">
-                            <line x1="250" y1="250" x2="150" y2="150" stroke-dasharray="5,5" />
-                            <line x1="250" y1="250" x2="320" y2="150" stroke-dasharray="5,5" />
-                            <line x1="250" y1="250" x2="380" y2="280" stroke-dasharray="5,5" />
-                            <line x1="250" y1="250" x2="300" y2="380" stroke-dasharray="5,5" />
-                        </g>
-                        
-                        <!-- Blue Community Nodes -->
-                        <g id="blue-nodes" class="community-group">
-                            <circle cx="120" cy="100" r="8" fill="#3b82f6" class="animate-pulse-slow node-burst" filter="url(#glow)" />
-                            <circle cx="150" cy="120" r="6" fill="#60a5fa" class="node-burst" />
-                            <circle cx="130" cy="180" r="7" fill="#2563eb" class="animate-pulse-slow node-burst" style="animation-delay: 0.5s" />
-                            <circle cx="100" cy="150" r="5" fill="#93c5fd" class="node-burst" />
-                            <circle cx="80" cy="200" r="6" fill="#3b82f6" class="node-burst" />
-                            <circle cx="150" cy="220" r="5" fill="#60a5fa" class="node-burst" />
-                            <circle cx="180" cy="150" r="4" fill="#93c5fd" opacity="0.8" class="node-burst" />
-                        </g>
-                        
-                        <!-- Purple Community Nodes -->
-                        <g id="purple-nodes" class="community-group">
-                            <circle cx="280" cy="150" r="7" fill="#8b5cf6" class="node-burst" />
-                            <circle cx="320" cy="120" r="8" fill="#7c3aed" class="animate-pulse-slow node-burst" filter="url(#glow)" />
-                            <circle cx="350" cy="150" r="6" fill="#a78bfa" class="node-burst" />
-                            <circle cx="320" cy="180" r="7" fill="#8b5cf6" class="animate-pulse-slow node-burst" style="animation-delay: 1s" />
-                            <circle cx="260" cy="200" r="5" fill="#c4b5fd" class="node-burst" />
-                            <circle cx="300" cy="100" r="5" fill="#a78bfa" class="node-burst" />
-                            <circle cx="360" cy="190" r="4" fill="#c4b5fd" opacity="0.8" class="node-burst" />
-                        </g>
-                        
-                        <!-- Orange Community Nodes -->
-                        <g id="orange-nodes" class="community-group">
-                            <circle cx="360" cy="220" r="7" fill="#f97316" class="node-burst" />
-                            <circle cx="400" cy="250" r="8" fill="#ea580c" class="animate-pulse-slow node-burst" filter="url(#glow)" />
-                            <circle cx="420" cy="300" r="7" fill="#f97316" class="animate-pulse-slow node-burst" style="animation-delay: 0.3s" />
-                            <circle cx="380" cy="320" r="6" fill="#fb923c" class="node-burst" />
-                            <circle cx="440" cy="280" r="5" fill="#fdba74" class="node-burst" />
-                            <circle cx="340" cy="280" r="5" fill="#fb923c" class="node-burst" />
-                            <circle cx="400" cy="200" r="4" fill="#fdba74" opacity="0.8" class="node-burst" />
-                        </g>
-                        
-                        <!-- Teal Community Nodes -->
-                        <g id="teal-nodes" class="community-group">
-                            <circle cx="250" cy="350" r="6" fill="#14b8a6" class="node-burst" />
-                            <circle cx="320" cy="380" r="8" fill="#0d9488" class="animate-pulse-slow node-burst" filter="url(#glow)" />
-                            <circle cx="350" cy="400" r="7" fill="#14b8a6" class="animate-pulse-slow node-burst" style="animation-delay: 0.7s" />
-                            <circle cx="320" cy="420" r="6" fill="#2dd4bf" class="node-burst" />
-                            <circle cx="380" cy="360" r="5" fill="#5eead4" class="node-burst" />
-                            <circle cx="280" cy="400" r="5" fill="#2dd4bf" class="node-burst" />
-                            <circle cx="220" cy="380" r="6" fill="#14b8a6" class="node-burst" />
-                        </g>
-                        
-                        <!-- Central Node -->
-                        <g id="center-node">
-                            <circle cx="250" cy="250" r="20" fill="#1e293b" filter="url(#glow)" class="node-burst">
-                                <animate attributeName="r" values="20;22;20" dur="3s" repeatCount="indefinite" />
-                            </circle>
-                            <circle cx="250" cy="250" r="12" fill="#3b82f6" opacity="0.8" class="node-burst" />
-                            <circle cx="250" cy="250" r="6" fill="white" opacity="0.9" class="node-burst" />
-                        </g>
-                        
-                        <!-- Data flow particles -->
-                        <g id="particles">
-                            <circle cx="0" cy="0" r="3" fill="#3b82f6" opacity="0.9">
-                                <animateMotion path="M150,120 L250,250" dur="3s" repeatCount="indefinite" />
-                                <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" />
-                            </circle>
-                            <circle cx="0" cy="0" r="3" fill="#8b5cf6" opacity="0.9">
-                                <animateMotion path="M320,150 L250,250" dur="3s" repeatCount="indefinite" delay="1s" />
-                                <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" delay="1s" />
-                            </circle>
-                            <circle cx="0" cy="0" r="3" fill="#f97316" opacity="0.9">
-                                <animateMotion path="M380,280 L250,250" dur="3s" repeatCount="indefinite" delay="2s" />
-                                <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" delay="2s" />
-                            </circle>
-                            <circle cx="0" cy="0" r="3" fill="#14b8a6" opacity="0.9">
-                                <animateMotion path="M320,380 L250,250" dur="3s" repeatCount="indefinite" delay="0.5s" />
-                                <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" delay="0.5s" />
-                            </circle>
-                        </g>
-                    </svg>
-                    
-                    <!-- Click hint -->
-                    <div id="click-hint" class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 text-xs text-slate-400 opacity-60 transition-opacity duration-300">
-                        Click graph to interact
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="research">
+      <h2 class="command"><span aria-hidden="true">$</span> show applied research</h2>
+      <dl class="topics">
+        <dt>Graph machine learning</dt>
+        <dd>My work centres on graph neural networks and graph representation learning. I study self-supervised methods that learn from graphs without manual labels and context-aware representations that capture how a node’s role varies across a graph. In drug discovery, I use knowledge graph embeddings to build predictive models.</dd>
+        <dt>Agents and agentic AI</dt>
+        <dd>I study how AI agents can support scientists in early-stage drug discovery and which tasks they can automate.</dd>
+        <dt>MLOps</dt>
+        <dd>I develop reproducible pipelines for deploying and monitoring predictive models at scale.</dd>
+      </dl>
     </section>
 
-    <!-- Quote Section -->
-    <section class="py-20 bg-slate-900 text-white">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <i data-lucide="quote" class="w-12 h-12 text-blue-400 mx-auto mb-6 opacity-50"></i>
-            <blockquote class="serif text-3xl md:text-4xl italic leading-relaxed mb-6">
-                "What do you have that you did not receive?"
-            </blockquote>
-            <p class="text-xl text-slate-400 mb-4 serif italic">
-                "ያልተቀበልኸው የራስህ የሆነ ነገር ምን አለ?"
-            </p>
-            <div class="w-16 h-1 bg-blue-500 mx-auto mt-8"></div>
-        </div>
+    <section id="publications">
+      <h2 class="command"><span aria-hidden="true">$</span> list publications</h2>
+      <ul class="papers">
+        <li>
+          <p class="venue">WWW 2023 Companion</p>
+          <h3><a href="https://doi.org/10.1145/3543873.3587596">Graph2Feat: Inductive Link Prediction via Knowledge Distillation</a></h3>
+        </li>
+        <li>
+          <p class="venue">WWW 2022 Companion</p>
+          <h3><a href="https://rais-itn.eu/storage/app/media/research/publications/3487553.3524728.pdf">Schemawalk: Schema aware random walks for heterogeneous graph embedding (PDF)</a></h3>
+        </li>
+        <li>
+          <p class="venue">Pattern Recognition, 2022</p>
+          <h3><a href="https://arxiv.org/abs/2010.05796">Pedestrian trajectory prediction with convolutional neural networks</a></h3>
+        </li>
+        <li>
+          <p class="venue">NeurIPS workshop, 2021</p>
+          <h3><a href="https://arxiv.org/abs/2108.10420">Jointly learnable data augmentations for self-supervised GNNs</a></h3>
+        </li>
+        <li>
+          <p class="venue">WWW 2021</p>
+          <h3><a href="https://arxiv.org/abs/2011.05208">Dynamic embeddings for interaction prediction</a></h3>
+        </li>
+        <li>
+          <p class="venue">WWW 2021</p>
+          <h3><a href="https://arxiv.org/abs/2103.14958">Self-supervised graph neural networks without explicit negative sampling</a></h3>
+        </li>
+        <li>
+          <p class="venue">Computing, 2019</p>
+          <h3><a href="https://doi.org/10.1007/s00607-018-0622-9">gat2vec: representation learning for attributed graphs</a></h3>
+        </li>
+      </ul>
+      <p class="scholar-note">For a complete list of my publications, see my <a href="https://scholar.google.com/citations?user=1A6eikYAAAAJ">Google Scholar profile</a>.</p>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-24 bg-white">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="grid md:grid-cols-3 gap-12">
-                <div class="md:col-span-1">
-                    <h2 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-2">Background</h2>
-                    <h3 class="text-3xl font-bold text-slate-900">About Me</h3>
-                    <div class="w-20 h-1 bg-slate-900 mt-4"></div>
-                </div>
-                <div class="md:col-span-2 space-y-6 text-lg text-slate-600 leading-relaxed">
-                    <p>
-                        I am a <strong class="text-slate-900">Senior AI Scientist at AstraZeneca</strong> (since 2022), where I apply cutting-edge machine learning to pharmaceutical research and development. Previously, I completed my postdoctoral research at KTH Royal Institute of Technology and earned my PhD in Computer Science with a Machine Learning specialization under the supervision of Prof. Montresor.
-                    </p>
-                    <p>
-                        My expertise spans <strong class="text-slate-900">Graph Machine Learning</strong>, <strong class="text-slate-900">Deep Learning</strong>, <strong class="text-slate-900">MLOps</strong>, and <strong class="text-slate-900">Large Language Models </strong>. I'm particularly focused on bridging advanced ML research with real-world applications in drug discovery and healthcare.
-                    </p>
-                    <p>
-                        Currently, my work focuses on productionizing AI systems at scale, combining deep learning innovations with robust MLOps practices to accelerate pharmaceutical innovation.
-                    </p>
-                    
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">
-                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center">
-                            <div class="text-xl font-bold text-blue-600 mb-1">AI Scientist</div>
-                            <div class="text-xs text-slate-600">Graph ML + MLOps + NLP</div>
-                        </div>
-                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center">
-                            <div class="text-xl font-bold text-blue-600 mb-1">Postdoc</div>
-                            <div class="text-xs text-slate-600">Graph ML + Deep Learning</div>
-                        </div>
-                        
-                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center">
-                            <div class="text-xl font-bold text-blue-600 mb-1">PhD</div>
-                            <div class="text-xs text-slate-600">Graph ML + Deep Learning</div>
-                        </div>
-                        
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="highlights">
+      <h2 class="command"><span aria-hidden="true">$</span> show highlights</h2>
+      <p>As a postdoctoral researcher at KTH Royal Institute of Technology, I combined graph neural networks with transformers for graph analysis. I also worked with Scania on forecasting pedestrian trajectories for autonomous driving.</p>
+      <p>I served on the program committee for The Web Conference (WWW) in 2022 and 2023. I also served on the program committees for IEEE SNAMS (2019 and 2020) and LOD (2018–2020).</p>
+      <p>My work on CAS2VEC received the Best Paper Award at IEEE SNAMS 2018.</p>
+      <p>I reviewed papers for journals including <cite>Pattern Recognition</cite> and <cite>IEEE Transactions on Knowledge and Data Engineering</cite>.</p>
     </section>
 
-    <!-- Research Focus -->
-    <section id="research" class="py-24 bg-slate-50">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-2">Focus Areas</h2>
-                <h3 class="text-3xl md:text-4xl font-bold text-slate-900">Research & Expertise</h3>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100">
-                    <div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="share-2" class="w-7 h-7 text-indigo-600"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-slate-900 mb-3">Graph Machine Learning</h4>
-                    <p class="text-slate-600">Deep learning on graph-structured data, representation learning, and self-supervised learning.</p>
-                </div>
-                
-                <div class="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100">
-                    <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="server" class="w-7 h-7 text-orange-600"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-slate-900 mb-3">MLOps</h4>
-                    <p class="text-slate-600">Productionizing ML models, CI/CD for ML, enabling traceable, reproducible, and scalable AI infrastructure.</p>
-                </div>
-
-                <div class="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100">
-                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="brain" class="w-7 h-7 text-blue-600"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-slate-900 mb-3">Large Language Models</h4>
-                    <p class="text-slate-600">Applying LLMs for scientific applications and knowledge extraction.</p>
-                </div>
-                
-            </div>
-        </div>
+    <section id="contact">
+      <h2 class="command"><span aria-hidden="true">$</span> contact me</h2>
+      <p>For collaborations on graph machine learning, predictive modelling or agentic AI, email me at <a href="mailto:zekariastilahun.kefato@astrazeneca.com">zekariastilahun.kefato@astrazeneca.com</a>.</p>
     </section>
+  </main>
 
-    <!-- Professional Activities -->
-    <section id="activities" class="py-24 bg-white">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="grid md:grid-cols-2 gap-16">
-                <div>
-                    <h2 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-2">Service</h2>
-                    <h3 class="text-3xl font-bold text-slate-900 mb-8">Professional Activities</h3>
-                    
-                    <div class="space-y-6">
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0 w-12 h-12 bg-slate-900 text-white rounded-full flex items-center justify-center font-bold text-sm">PC</div>
-                            <div>
-                                <h4 class="font-bold text-slate-900">Program Committee Member</h4>
-                                <p class="text-slate-600 text-sm mt-1">IEEE SNAMS'19, SNAMS'20 • Social Networks Analysis, Management and Security</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0 w-12 h-12 bg-slate-900 text-white rounded-full flex items-center justify-center font-bold text-sm">PC</div>
-                            <div>
-                                <h4 class="font-bold text-slate-900">Program Committee Member</h4>
-                                <p class="text-slate-600 text-sm mt-1">LOD'18, LOD'19, LOD'20 • Machine Learning, Optimization, and Data Science</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center">
-                                <i data-lucide="eye" class="w-5 h-5"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-slate-900">Reviewer</h4>
-                                <p class="text-slate-600 text-sm mt-1">Neurocomputing • Pattern Recognition • IEEE TKDE • Computing Journal</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200">
-                    <h4 class="font-bold text-slate-900 mb-6 flex items-center gap-2">
-                        <i data-lucide="calendar" class="w-5 h-5 text-blue-600"></i>
-                        Career Timeline
-                    </h4>
-                    <div class="relative border-l-2 border-slate-300 ml-3 space-y-8">
-                        <div class="relative pl-8">
-                            <div class="absolute -left-2 top-1 w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
-                            <div class="text-sm text-blue-600 font-semibold">2022 - Present</div>
-                            <div class="text-slate-900 font-bold">Senior AI Scientist</div>
-                            <div class="text-sm text-slate-600">AstraZeneca</div>
-                        </div>
-                        <div class="relative pl-8">
-                            <div class="absolute -left-2 top-1 w-4 h-4 bg-slate-400 rounded-full border-4 border-white"></div>
-                            <div class="text-sm text-slate-500 font-semibold">Postdoc</div>
-                            <div class="text-slate-900 font-medium">KTH Royal Institute</div>
-                        </div>
-                        <div class="relative pl-8">
-                            <div class="absolute -left-2 top-1 w-4 h-4 bg-slate-400 rounded-full border-4 border-white"></div>
-                            <div class="text-sm text-slate-500 font-semibold">PhD</div>
-                            <div class="text-slate-900 font-medium">Computer Science</div>
-                            <div class="text-sm text-slate-600">Machine Learning Specialization</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-24 bg-slate-900 text-white">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-sm font-bold text-blue-400 uppercase tracking-wider mb-2">Expertise</h2>
-                <h3 class="text-3xl md:text-4xl font-bold">Technical Skills</h3>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div>
-                    <h4 class="text-lg font-semibold mb-6 flex items-center gap-2 text-blue-400">
-                        <i data-lucide="brain" class="w-5 h-5"></i>
-                        Data Science, ML & AI
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Machine Learning</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Deep Learning</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Graph Machine Learning</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">EDA</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">NLP</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Applied Language Modeling</span>
-                        
-                    </div>
-                </div>
-                
-                <div>
-                    <h4 class="text-lg font-semibold mb-6 flex items-center gap-2 text-orange-400">
-                        <i data-lucide="server" class="w-5 h-5"></i>
-                        MLOps & Engineering
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">MLOps</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Docker</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">CI/CD</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Model Monitoring</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">Apache Spark</span>
-                    </div>
-                </div>
-                
-                <div>
-                    <h4 class="text-lg font-semibold mb-6 flex items-center gap-2 text-purple-400">
-                        <i data-lucide="code-2" class="w-5 h-5"></i>
-                        Frameworks
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">PyTorch</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">TensorFlow</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">LangChain & LangGraph</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">HuggingFace</span>
-                        <span class="skill-tag px-3 py-2 bg-slate-800 rounded-lg text-sm border border-slate-700 cursor-default">MLflow</span>
-                    </div>
-                </div>
-                
-                <div>
-                    <h4 class="text-lg font-semibold mb-6 flex items-center gap-2 text-emerald-400">
-                        <i data-lucide="terminal" class="w-5 h-5"></i>
-                        Programming & Scripting Languages
-                    </h4>
-                    <div class="space-y-2">
-                        <div class="flex justify-between items-center text-sm">
-                            <span>Python</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[95%] rounded-full"></div>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-center text-sm">
-                            <span>SQL</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[75%] rounded-full"></div>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-center text-sm">
-                            <span>Shell</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[70%] rounded-full"></div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex justify-between items-center text-sm">
-                            <span>R</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[50%] rounded-full"></div>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-center text-sm">
-                            <span>Java</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[50%] rounded-full"></div>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-center text-sm">
-                            <span>C++</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[50%] rounded-full"></div>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-center text-sm">
-                            <span>Java Script</span>
-                            <div class="w-20 h-1.5 bg-slate-700 rounded-full">
-                                <div class="h-full bg-emerald-500 w-[50%] rounded-full"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact/Footer -->
-    <section id="contact" class="py-24 bg-white">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Let's Connect</h2>
-            <p class="text-lg text-slate-600 mb-12">
-                Interested in collaboration on Graph ML, LLMs, or AI for drug discovery? 
-                Feel free to reach out.
-            </p>
-            
-            <div class="flex flex-wrap justify-center gap-4 mb-12">
-                <a href="mailto:zekariastilahun.kefato@astrazeneca.com" class="flex items-center gap-3 px-6 py-3 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors text-slate-700">
-                    <i data-lucide="mail" class="w-5 h-5"></i>
-                    <span class="font-medium">Email</span>
-                </a>
-                <a href="https://www.linkedin.com/in/zekarias-tilahun" target="_blank" rel="noopener" class="flex items-center gap-3 px-6 py-3 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors text-slate-700">
-                    <i data-lucide="linkedin" class="w-5 h-5"></i>
-                    <span class="font-medium">LinkedIn</span>
-                </a>
-                <a href="https://github.com/zekarias-tilahun" target="_blank" rel="noopener" class="flex items-center gap-3 px-6 py-3 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors text-slate-700">
-                    <i data-lucide="github" class="w-5 h-5"></i>
-                    <span class="font-medium">GitHub</span>
-                </a>
-                <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener" class="flex items-center gap-3 px-6 py-3 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors text-slate-700">
-                    <i data-lucide="graduation-cap" class="w-5 h-5"></i>
-                    <span class="font-medium">Scholar</span>
-                </a>
-            </div>
-            
-            <div class="pt-12 border-t border-slate-200">
-                <p class="text-slate-500 text-sm mb-2">
-                    © <span id="year"></span> Zekarias Tilahun Kefato. All rights reserved.
-                </p>
-                <p class="text-slate-400 text-xs">
-                    Senior AI Scientist at AstraZeneca
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <script>
-        lucide.createIcons();
-        document.getElementById('year').textContent = new Date().getFullYear();
-        
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-        
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-md');
-                navbar.classList.add('bg-white/95');
-                navbar.classList.remove('bg-white/80');
-            } else {
-                navbar.classList.remove('shadow-md');
-                navbar.classList.remove('bg-white/95');
-                navbar.classList.add('bg-white/80');
-            }
-        });
-        
-        // Graph Interaction Logic
-        const graphContainer = document.getElementById('graph-container');
-        const shockwave = document.getElementById('shockwave');
-        const clickHint = document.getElementById('click-hint');
-        let isExpanded = false;
-        let clickCount = 0;
-        
-        // Handle click/tap
-        function handleGraphInteraction(e) {
-            e.preventDefault();
-            clickCount++;
-            
-            // Hide hint after first click
-            if (clickCount === 1) {
-                clickHint.style.opacity = '0';
-                setTimeout(() => clickHint.style.display = 'none', 300);
-            }
-            
-            // Trigger shockwave
-            triggerShockwave();
-            
-            // Toggle expansion state
-            if (!isExpanded) {
-                expandGraph();
-            } else {
-                collapseGraph();
-            }
-            
-            // Rotate communities on every click
-            rotateCommunities();
-            
-            // Change edge colors occasionally
-            if (clickCount % 3 === 0) {
-                randomizeColors();
-            }
-            
-            isExpanded = !isExpanded;
-        }
-        
-        function triggerShockwave() {
-            shockwave.style.opacity = '0.8';
-            shockwave.style.r = '0';
-            
-            // Animate shockwave using requestAnimationFrame for smoothness
-            let progress = 0;
-            const duration = 800;
-            const startTime = performance.now();
-            
-            function animate(currentTime) {
-                const elapsed = currentTime - startTime;
-                progress = Math.min(elapsed / duration, 1);
-                
-                const currentRadius = progress * 200;
-                const currentOpacity = 0.8 * (1 - progress);
-                const strokeWidth = 4 * (1 - progress);
-                
-                shockwave.setAttribute('r', currentRadius);
-                shockwave.style.opacity = currentOpacity;
-                shockwave.setAttribute('stroke-width', strokeWidth);
-                
-                if (progress < 1) {
-                    requestAnimationFrame(animate);
-                } else {
-                    shockwave.style.opacity = '0';
-                }
-            }
-            
-            requestAnimationFrame(animate);
-        }
-        
-        function expandGraph() {
-            const nodes = document.querySelectorAll('.node-burst');
-            nodes.forEach((node, index) => {
-                const cx = parseFloat(node.getAttribute('cx'));
-                const cy = parseFloat(node.getAttribute('cy'));
-                const centerX = 250;
-                const centerY = 250;
-                
-                // Calculate vector from center
-                const dx = cx - centerX;
-                const dy = cy - centerY;
-                
-                // Expand outward by 15-25%
-                const expansionFactor = 1.2 + (Math.random() * 0.1);
-                const newCx = centerX + dx * expansionFactor;
-                const newCy = centerY + dy * expansionFactor;
-                
-                // Stagger the animation
-                setTimeout(() => {
-                    node.style.transformBox = 'fill-box';
-                    node.style.transformOrigin = 'center';
-                    node.style.transform = `translate(${dx * 0.25}px, ${dy * 0.25}px)`;
-                    
-                    // Scale up slightly
-                    node.style.transform += ' scale(1.3)';
-                }, index * 20);
-            });
-            
-            // Fade center node
-            document.getElementById('center-node').style.opacity = '0.6';
-        }
-        
-        function collapseGraph() {
-            const nodes = document.querySelectorAll('.node-burst');
-            nodes.forEach((node, index) => {
-                setTimeout(() => {
-                    node.style.transform = 'translate(0, 0) scale(1)';
-                }, index * 15);
-            });
-            
-            document.getElementById('center-node').style.opacity = '1';
-        }
-        
-        function rotateCommunities() {
-            const groups = ['blue-nodes', 'purple-nodes', 'orange-nodes', 'teal-nodes'];
-            const rotations = [15, -20, 25, -15]; // Different rotation for each community
-            
-            groups.forEach((groupId, index) => {
-                const group = document.getElementById(groupId);
-                const currentRotation = (clickCount * rotations[index]) % 360;
-                group.style.transformBox = 'fill-box';
-                group.style.transformOrigin = '250px 250px';
-                group.style.transition = 'transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
-                group.style.transform = `rotate(${currentRotation}deg)`;
-            });
-        }
-        
-        function randomizeColors() {
-            const colors = ['#ef4444', '#f59e0b', '#10b981', '#06b6d4', '#8b5cf6', '#ec4899'];
-            const edges = document.querySelectorAll('.community-edges');
-            
-            edges.forEach(edge => {
-                const randomColor = colors[Math.floor(Math.random() * colors.length)];
-                edge.style.stroke = randomColor;
-                edge.style.opacity = '0.8';
-                edge.style.filter = 'drop-shadow(0 0 4px ' + randomColor + ')';
-            });
-            
-            // Reset after 1.5 seconds
-            setTimeout(() => {
-                edges.forEach(edge => {
-                    edge.style.stroke = '';
-                    edge.style.opacity = '';
-                    edge.style.filter = '';
-                });
-            }, 1500);
-        }
-        
-        // Event listeners
-        graphContainer.addEventListener('click', handleGraphInteraction);
-        graphContainer.addEventListener('touchstart', (e) => {
-            e.preventDefault(); // Prevent scroll on touch
-            handleGraphInteraction(e);
-        }, { passive: false });
-        
-        // Hover hint effect
-        graphContainer.addEventListener('mouseenter', () => {
-            if (clickCount === 0) {
-                clickHint.style.opacity = '1';
-            }
-        });
-        
-        graphContainer.addEventListener('mouseleave', () => {
-            if (clickCount === 0) {
-                clickHint.style.opacity = '0.6';
-            }
-        });
-    </script>
+  <footer class="wrap">
+    <blockquote>
+      <p>“What do you have that you did not receive?”</p>
+      <p lang="am">“ያልተቀበልኸው የራስህ የሆነ ነገር ምን አለ?”</p>
+    </blockquote>
+    <a href="#top">Back to top</a>
+  </footer>
 </body>
 </html>
